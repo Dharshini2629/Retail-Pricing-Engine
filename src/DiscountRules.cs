@@ -3,7 +3,7 @@ namespace RetailPricingEngine;
 
 public class DiscountRules
 {
-    public decimal FestiveDiscount { get; set; } = 20;
-    public decimal MinimumPurchaseAmount { get; set; } = 1000;
+    public decimal FestiveDiscount { get; set; } = 15;
+    public decimal MinimumPurchaseAmount { get; set; } = 800;
 }
 '@ | Set-Content src/DiscountRules.cs

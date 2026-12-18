@@ -6,9 +6,9 @@ public class SeasonalDiscount
     public decimal ApplyDiscount(decimal amount)
     {
         if (amount < 0)
-            throw new ArgumentException("Amount cannot be negative");
+            throw new ArgumentException("Seasonal amount must be positive");
 
-        return amount;
+        return amount * 0.90m;
     }
 }
 '@ | Set-Content src/SeasonalDiscount.cs
