@@ -6,5 +6,7 @@ public class PricingEngine
             throw new ArgumentException("Amount cannot be negative");
 
         return amount * 0.80m;
+        if (amount == 0)
+            throw new ArgumentException("Amount must be greater than zero");
     }
 }
